@@ -50,7 +50,9 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-	.rune-code-copy__button {
-		transition: none;
+	.rune-code-copy {
+		&__button {
+			transition: none;
+		}
 	}
 }
